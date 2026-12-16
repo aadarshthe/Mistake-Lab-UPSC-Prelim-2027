@@ -1,0 +1,137 @@
+{
+  "source": "/mnt/data/upsc_mistake_lab_v34_1_refresh_fixed.html",
+  "source_size": 2416312,
+  "index_size": 12008,
+  "styles": [
+    {
+      "name": "analytics.css",
+      "bytes": 7157
+    },
+    {
+      "name": "base.css",
+      "bytes": 21758
+    },
+    {
+      "name": "editorial.css",
+      "bytes": 10969
+    },
+    {
+      "name": "ui-and-landing.css",
+      "bytes": 11250
+    }
+  ],
+  "scripts": [
+    {
+      "name": "00-theme-bootstrap.js",
+      "bytes": 672
+    },
+    {
+      "name": "01-apply-theme.js",
+      "bytes": 43
+    },
+    {
+      "name": "02-app-core.js",
+      "bytes": 11013
+    },
+    {
+      "name": "03-exam-and-reports.js",
+      "bytes": 37461
+    },
+    {
+      "name": "04-performance-analytics.js",
+      "bytes": 8200
+    },
+    {
+      "name": "05-sidebar-icons.js",
+      "bytes": 2586
+    },
+    {
+      "name": "06-study-and-mistakes.js",
+      "bytes": 5363
+    },
+    {
+      "name": "07-smart-practice.js",
+      "bytes": 7350
+    },
+    {
+      "name": "08-cloud-bar.js",
+      "bytes": 78
+    },
+    {
+      "name": "09-landing-and-login.js",
+      "bytes": 1291
+    },
+    {
+      "name": "10-supabase-public-config.js",
+      "bytes": 293
+    },
+    {
+      "name": "11-supabase-data-sync.js",
+      "bytes": 13555
+    },
+    {
+      "name": "12-scanned-pdf-support.js",
+      "bytes": 1710
+    },
+    {
+      "name": "13-pdf-extraction-parsers.js",
+      "bytes": 13229
+    },
+    {
+      "name": "14-source-document-viewer.js",
+      "bytes": 9611
+    },
+    {
+      "name": "15-large-test-workflow.js",
+      "bytes": 8279
+    },
+    {
+      "name": "16-countdown-and-charts.js",
+      "bytes": 8919
+    },
+    {
+      "name": "17-daily-quote-rotation.js",
+      "bytes": 16204
+    },
+    {
+      "name": "18-strategy-lab.js",
+      "bytes": 31481
+    },
+    {
+      "name": "19-data-management.js",
+      "bytes": 1690
+    }
+  ],
+  "assets": {
+    "mistake-mark.webp": {
+      "bytes": 36382,
+      "sha256": "ac20091f4860d39aa72c0ed5ad9dc1210b9dd873d458c37366e8144628561dc0",
+      "mime": "image/webp"
+    },
+    "newspaper-reader.webp": {
+      "bytes": 91100,
+      "sha256": "4a58d91fe03c93800585630eefb218148b9dfa650e5c2cfd4ef11bb8a057d6bd",
+      "mime": "image/webp"
+    },
+    "footer-detail.webp": {
+      "bytes": 19586,
+      "sha256": "ae65dff3d58b30e341fd018c32fabbd7618f9627444fd9cb0109d0d2c6140e4d",
+      "mime": "image/webp"
+    },
+    "illustrated-students.gif": {
+      "bytes": 932297,
+      "sha256": "eb8a9cd411a129c514ada2937af91a259ca7b5beb8221361874a9d888b292a30",
+      "mime": "image/gif"
+    },
+    "students-left.webp": {
+      "bytes": 20004,
+      "sha256": "e55689b26f2e2193dc343b89e1d1ddb3028447fb50391d9aa8a7fd5bad317654",
+      "mime": "image/webp"
+    },
+    "students-right.webp": {
+      "bytes": 21878,
+      "sha256": "d008bd6e50826e845471fdd5dcb626297d80c884ec22b830973a38f51e583886",
+      "mime": "image/webp"
+    }
+  }
+}
