@@ -1,52 +1,156 @@
-# MistakeLab V34.2 — Modular Editorial Build
+# MistakeLab — UPSC Prelims 2027
 
-This GitHub Pages-ready build separates the application into HTML, CSS, JavaScript and image assets.
+**Practice smarter. Understand your mistakes. Improve with every test.**
 
-## Folders
+MistakeLab is a UPSC Prelims preparation and performance-analysis dashboard designed to help aspirants identify weak areas, track mistakes, analyze mock tests, and plan revision using data-driven insights.
 
-- `index.html`: page structure, the GitHub Pages entry point
-- `css/`: original styles, maintained in cascade order (4 files)
-- `js/`: application scripts, maintained in original execution order (20 classic scripts)
-- `assets/`: 6 unique image/GIF files, extracted losslessly from inline data URLs
-- `.nojekyll`: ensures GitHub Pages serves the folder as plain static content
+Rather than simply displaying test scores, MistakeLab helps answer an important question:
 
-## Deploy
+**Why am I losing marks, and what should I improve next?**
 
-1. **Back up** your existing Supabase data from the app's Uploads & backup menu.
-2. Extract the ZIP. The extracted folder contains `index.html`, `css`, `js`, `assets`, and `.nojekyll`.
-3. In your existing GitHub repository, replace the root `index.html` with this `index.html` and upload **both folders recursively**: `css/`, `js/`, and `assets/`.
-4. The easiest reliable way is via Git on your computer:
+## Live Website
+
+[Launch MistakeLab](https://aadarshthe.github.io/Mistake-Lab-UPSC-Prelim-2027/)
+
+## Features
+
+### 1. PDF Mock Test Import
+- Import question papers and solutions.
+- Convert supported PDFs into interactive MCQ tests.
+- Support for daily, weekly, sectional, and full-length tests.
+- Question-wise timing and performance tracking.
+
+### 2. Mistake Book
+- Automatically collect incorrectly answered questions.
+- Organize mistakes by subject, topic, and subtopic.
+- Revisit incorrect questions through Smart Practice.
+- Track improvement over repeated attempts.
+
+### 3. Performance Analytics
+- Subject-wise accuracy and scores.
+- Topic-wise strengths and weaknesses.
+- Negative marking analysis.
+- Question difficulty analysis.
+- Test history and performance trends.
+
+### 4. Smart Practice
+- Practice questions from weak areas.
+- Revise previously incorrect questions.
+- Track improvement through repeated practice.
+
+### 5. Preparation Dashboard
+- Countdown to UPSC Prelims 2027 — **23 May 2027**.
+- Preparation consistency heatmap.
+- Subject-wise progress.
+- Test and revision history.
+
+### 6. Strategy Lab
+- Review test performance.
+- Identify repeated mistakes.
+- Compare strengths and weaknesses.
+- Use performance insights to prioritize revision.
+
+### 7. Cloud Sync
+- Supabase-based authentication and data synchronization.
+- Access saved preparation data across supported browser sessions.
+- Maintain test history and progress.
+
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Application structure |
+| CSS3 | Responsive interface and styling |
+| JavaScript | Quiz engine, analytics, and application logic |
+| PDF.js | PDF text extraction |
+| Tesseract.js | OCR for supported scanned documents |
+| Supabase | Authentication and cloud data |
+| GitHub Pages | Static website hosting |
+
+## Project Structure
+
+```text
+MistakeLab/
+├── index.html
+├── css/
+│   ├── base.css
+│   ├── ui-and-landing.css
+│   ├── analytics.css
+│   └── editorial.css
+├── js/
+│   ├── 00-theme-bootstrap.js
+│   ├── 02-app-core.js
+│   ├── 03-exam-and-reports.js
+│   ├── 10-supabase-public-config.js
+│   ├── 11-supabase-data-sync.js
+│   ├── 13-pdf-extraction-parsers.js
+│   ├── 18-strategy-lab.js
+│   └── ...
+├── assets/
+│   ├── mistake-mark.webp
+│   ├── newspaper-reader.webp
+│   ├── illustrated-students.gif
+│   └── ...
+├── verify.py
+├── build-manifest.json
+└── README_DEPLOY.md
+```
+
+## Getting Started
+
+### 1. Clone the Repository
 
 ```bash
-# In a fresh clone or an existing checkout of your GitHub repository:
 git clone https://github.com/aadarshthe/Mistake-Lab-UPSC-Prelim-2027.git
 cd Mistake-Lab-UPSC-Prelim-2027
-# Copy index.html, css/, js/, assets/ and .nojekyll from this ZIP into this folder.
-git add index.html css js assets .nojekyll
-git commit -m "Deploy modular MistakeLab V34.2"
-git push origin main
 ```
 
-If you prefer the GitHub web uploader, use **Add file → Upload files** and drag the extracted files and directories together. Confirm folders remain in the paths shown below before committing. Do not upload the ZIP as the site source.
+### 2. Start a Local Server
 
-5. Confirm the latest green deployment in GitHub **Actions**.
-6. Visit `https://aadarshthe.github.io/Mistake-Lab-UPSC-Prelim-2027/?v=34.2` and refresh. The landing/login/workspace shows **V34.2 · Modular Editorial**.
-
-## Test
-
-Start a local server in the project directory:
+Make sure Python 3 is installed.
 
 ```bash
-python3 -m http.server 5500
+python3 -m http.server 8000
 ```
 
-Open `http://localhost:5500/` in a browser. The external Supabase UMD SDK and PDF extraction packages still require internet access. For a quick code/link integrity check run `python3 verify.py`. If Node.js is installed, it checks JavaScript syntax too.
+Open:
 
-## Notes
+`http://localhost:8000`
 
-- Existing Supabase project configuration, schema, and RLS policies are unchanged.
-- No new database migration is required.
-- Only the **public** Supabase client key is included in the browser source; do not add any secret/service_role keys.
-- Browser-backed local data is origin-specific: running `file://` or `localhost` does not automatically read GitHub Pages local data; sign in and sync with Supabase.
-- Only original files that are already public under this repository should be committed. Uploaded question and solutions PDFs remain private within Supabase Storage.
-- Splitting large base64 data does not fix all network problems. A connection is required for CDN-hosted libraries and Supabase login.
+### 3. Deploy on GitHub Pages
+
+1. Push the project files to the `main` branch.
+2. Open repository **Settings → Pages**.
+3. Under **Build and deployment**, select **Deploy from a branch**.
+4. Select `main` and `/ (root)`.
+5. Save and wait for deployment.
+
+The application will be available at:
+
+https://aadarshthe.github.io/Mistake-Lab-UPSC-Prelim-2027/
+
+## Important Notes
+
+- Keep `index.html` in the repository root.
+- Preserve the `css/`, `js/`, and `assets/` directory structure.
+- Do not upload only `index.html`; the modular application requires its supporting files.
+- PDF extraction quality depends on the document format and scan quality.
+- Keep Supabase service-role keys and other private credentials out of the public repository.
+
+## Roadmap
+
+- Improved PDF parsing across different test providers.
+- More detailed subject and topic analytics.
+- Advanced revision recommendations.
+- Improved mobile responsiveness.
+- Additional exam simulation and revision workflows.
+
+## Disclaimer
+
+MistakeLab is an independent preparation tool and is not affiliated with or endorsed by UPSC. Imported question papers and solutions remain subject to their respective owners' rights.
+
+## Made With ❤️
+
+**Made by Adarsh Tripathi**
+
+Built to make UPSC preparation more structured, measurable, and focused on continuous improvement.
