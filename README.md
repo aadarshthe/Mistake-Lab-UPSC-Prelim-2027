@@ -1,3 +1,7 @@
+# MistakeLab V58 · Web
+
+Responsive GitHub Pages edition: desktop workspace navigation, phone-friendly glass home and bottom navigation, Manrope, supplied green mascot branding, pitch-black workspace dark theme, local PDF.js and Supabase libraries. Existing V52 functionality, IndexedDB and Supabase workspace keys remain intact.
+
 V52 improves scanned answer-key OCR and first-question recovery after booklet cover notices. The review screen accepts a pasted answer key. OCR may still leave answers incomplete or misread, so verify all content against the original.
 
 V51 improves PDF question-count detection using the stated count, numbered questions and answer keys. It also recognises pasted Markdown question headings. Review inferred counts and extracted content against the source.

@@ -1,7 +1,7 @@
 
 async function readScannedSolutions(f,msg){
- const pdfjs=await import('https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.min.mjs');
- pdfjs.GlobalWorkerOptions.workerSrc='https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.worker.min.mjs';
+ const pdfjs=await import(new URL('vendor/pdf.min.js',document.baseURI).href);
+ pdfjs.GlobalWorkerOptions.workerSrc=new URL('vendor/pdf.worker.min.js',document.baseURI).href;
  const p=await pdfjs.getDocument({data:new Uint8Array(await f.arrayBuffer())}).promise;
  let pages=[],worker=null;
  try{for(let i=1;i<=p.numPages;i++){

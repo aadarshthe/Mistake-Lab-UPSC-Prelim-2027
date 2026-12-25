@@ -1,11 +1,13 @@
-# Deploy MistakeLab V52
+# Deploy MistakeLab V58 Web
 
 1. Export a full backup under Uploads & backup.
 2. Extract the ZIP.
-3. Copy the complete contents into your existing GitHub Pages repository folder, including index.html, css, js, assets and .nojekyll. Keep the existing .git folder.
+3. Copy the complete contents into your existing GitHub Pages repository folder, including index.html, css, js, assets, vendor, tests, verify.py, build-manifest.json and .nojekyll. Keep the existing .git folder.
 4. Commit and push the files. Wait for GitHub Pages to finish deploying.
-5. Open the site and check the V52.0 Scanned PDF Review label. Refresh if the previous version is cached.
+5. Open the site and check the V58.1 · Web label. Refresh if the previous version is cached.
 6. If you use Supabase, sign in and wait for Synced before switching devices.
+
+The site must be hosted through HTTP(S), not opened as a file. PDF.js and Supabase are bundled locally; scanned PDF OCR still needs internet access to load Tesseract. The website does not include Android notifications or a native APK. All existing workspace storage identifiers are unchanged.
 
 Your daily target defaults to 11 hours and can be changed from Study hours. Workload is an estimate of unfinished work. New topics use 150 minutes, each PNP test uses 60 minutes plus 60 minutes of analysis, and daily recall uses 30 minutes. Reviews use their planned durations. Logged study time is separate.
 
@@ -74,3 +76,18 @@ V52 scanned answer-key review
 - Missing or conflicting answers remain incomplete. Check all detected questions and answers against the source before verifying.
 - In the review screen, open Paste or correct an answer key. Enter numbered answers such as 1. D, one per line, and choose Apply pasted answers. Conflicting entries are cleared and all prior verification is reset.
 - OCR results depend on scan quality, browser and available library versions. A structurally complete draft is not proof of accuracy.
+
+## V58.1 light-theme quiz fix
+This maintenance release keeps the existing account, storage, scoring and question data unchanged.
+Selected answers and confidence ratings use a blue background/border; unselected options
+use a neutral light surface. The answer choice also has a checkmark, and answer controls
+expose their selected state to assistive technology. Correct/wrong feedback and palette
+review borders retain their semantic colors. Dark-theme styles are unchanged.
+
+If replacing only changed project files rather than the full release, copy:
+`index.html`, `build-manifest.json`, `verify.py`, `css/editorial.css`,
+`css/quiz-selection.css`, `js/00-theme-bootstrap.js`, `js/03-exam-and-reports.js`,
+`js/07-smart-practice.js`, `tests/quiz-selection.test.cjs`, and this README.
+After pushing, wait for GitHub Pages to deploy and hard-refresh the site.
+Test by selecting each answer and confidence rating, clearing the answer,
+moving to the next/previous question, and switching between light and dark theme.

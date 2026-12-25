@@ -1,0 +1,17 @@
+/* Website-wide type and accessible glass visual system */
+@font-face{font-family:MistakeManrope;src:url('../assets/fonts/manrope-regular.ttf') format('truetype');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:MistakeManrope;src:url('../assets/fonts/manrope-bold.ttf') format('truetype');font-style:normal;font-weight:700;font-display:swap}
+.web-mobile-landing{display:none}
+@media(min-width:801px){
+#m-frame,#m-home,#m-library{display:none!important}
+body:not(.dark),body.dark,#cloudGate{font-family:MistakeManrope,system-ui,sans-serif}
+body :is(button,input,textarea,select),body main :is(h1,h2,h3,h4),body>header h1,#cloudGate :is(h1,h2,h3,p,button,input,small),#nav .wn-brand{font-family:MistakeManrope,system-ui,sans-serif!important}
+body:not(.dark){--bg:#f4f8f3;--card:#fff;--border:#dce6dc;--ink:#18261c;background:radial-gradient(ellipse at 90% 0%,#deebd6 0,transparent 48%),#f5f8f4}
+body.dark,html[data-ml-theme=dark]{--bg:#000;--card:#101010;--control:#181818;--border:#2d2d2d;background:#000!important}
+body.dark>header,body.dark #nav,body.dark #workspace-toolbar{background:#080808!important}
+body.dark main .panel,body.dark main .metric{background:#111!important;border-color:#2d2d2d!important}
+body:not(.dark) main :is(.panel,.metric){background:linear-gradient(140deg,rgba(255,255,255,.95),rgba(255,255,255,.8));border-color:rgba(170,190,166,.45);box-shadow:0 4px 22px rgba(40,68,38,.06),inset 0 1px 0 #fff}
+@supports(backdrop-filter:blur(12px)){body:not(.dark) #workspace-toolbar{background:rgba(247,250,244,.86);backdrop-filter:blur(12px) saturate(140%)}}
+}
+@media(prefers-reduced-motion:reduce){html body *{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+@media(prefers-reduced-transparency:reduce){body #workspace-toolbar{backdrop-filter:none!important;background:var(--bg)!important}}
